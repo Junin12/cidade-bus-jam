@@ -1,2 +1,61 @@
-{"name":"Cidade Bus Jam","short_name":"Bus Jam","description":"Quebra-cabeça de ônibus: libere a rua e construa sua cidade.","start_url":"./index.html","scope":"./","display":"standalone","orientation":"portrait","background_color":"#1d2b4f","theme_color":"#1d2b4f","lang":"pt-BR",
-"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "id": "./index.html",
+ "name": "Cidade Bus Jam",
+ "short_name": "Bus Jam",
+ "description": "Quebra-cabeça de ônibus: libere a rua e construa sua cidade.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#1d2b4f",
+ "theme_color": "#1d2b4f",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "capturas/1-campanha.webp",
+   "sizes": "540x1080",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Fases de ônibus para liberar a rua"
+  },
+  {
+   "src": "capturas/4-cidade.webp",
+   "sizes": "540x1080",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Construa a sua cidade"
+  },
+  {
+   "src": "capturas/2-rodoviaria.webp",
+   "sizes": "540x1080",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Modo Rodoviária"
+  }
+ ]
+}

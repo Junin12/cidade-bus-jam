@@ -38,7 +38,7 @@ gradlew bundleRelease
 
 Assinatura: copie `keystore.properties.example` para `keystore.properties` e aponte para a sua chave de upload (crie no Android Studio em *Build → Generate Signed Bundle*). Guarde a chave e as senhas fora do Git.
 
-A cada nova versão, aumente `versionCode` em `android/app/build.gradle.kts`.
+A cada nova versão, aumente `VERSION_CODE` (e, se quiser, `VERSION_NAME`) em `android/gradle.properties`.
 
 ## 5. Antes de enviar
 - `node tests/fases.test.js` (todas as fases com solução).
